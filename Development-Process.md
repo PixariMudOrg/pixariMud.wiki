@@ -20,10 +20,11 @@ This environment will include the same software and setup used on our Live serve
 ### Running the MUD in Docker
 
 1. Go to **Images** and click the **Run** button (i.e. It looks like a play icon)
-2. Click **Run** to create a new container and this should automatically start the Evennia server
-3. It will display the server output in **Containers > Random Name > Logs**
-4. You can get a command line and interact with the server in the **Exec** tab
-5. Open a MUD client or your browser and connect to http://localhost:4001
+2. Click **Run** again to create a new container for the image
+3. This should automatically start the Evennia server
+4. It will display the server output in **Containers > Random Name > Logs**
+5. You can get a command line and interact with the server in the **Exec** tab
+6. Open a MUD client or your browser and connect to http://localhost:4001
 
 ### Making Updates to the MUD
 
