@@ -20,7 +20,7 @@ This environment will include the same software and setup used on our Live serve
 ### Running the MUD in Docker
 
 1. Go to **Images** and click the **Run** button (i.e. It looks like a play icon)
-2. Expand the **Optional Settings** and add some settings ...
+2. Expand the **Optional Settings** and make some updates ...
     - Enter a name for the container
         - e.g. PixariMUD
     - Under **Ports**
