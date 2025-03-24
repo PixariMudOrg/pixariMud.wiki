@@ -2,7 +2,7 @@
 
 We require everyone who works on the MUD to use our standardized development environment.
 
-This environment will include the same software and setup used on our Live server. This allows new developers to get up and running quickly and to be able to develop against a common environment. It also allows us to reproduce issues without worrying about the differences on each person's computer.
+This environment will include the same software and setup used on our Live server. This allows new developers to get up and running quickly and to be able to develop against a common environment that everyone uses. It also allows us to reproduce issues without worrying about the differences on each person's computer.
 
 ### Installing Docker
 
