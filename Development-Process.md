@@ -6,8 +6,8 @@ This environment will include the same software and setup used on our Live serve
 
 ### Cloning the Repository
 
-1. Install a [Git](https://git-scm.com/downloads) client
-2. Navigate to a project directory on your computer (e.g. cd c:\User\<Username>\Projects)
+1. Install a [Git](https://git-scm.com/downloads) client on your computer
+2. Navigate to a project directory (e.g. cd c:\User\<Username>\Projects)
 3. Run `git clone https://github.com/PixariMudOrg/pixariMud.git`
 
 ### Installing Docker
@@ -19,9 +19,9 @@ This environment will include the same software and setup used on our Live serve
 
 ### Running the MUD in Docker
 
-1. Go to **Images** and click the **Run** button (i.e. it looks like a play icon)
+1. Go to **Images** and click the **Run** button (i.e. It looks like a play icon)
 2. Click **Run** to create a new container and this should automatically start the Evennia server
-3. It will display the server output in **Containers > <random name> > Logs**
+3. It will display the server output in **Containers > Random Name > Logs**
 4. You can get a command line and interact with the server in the **Exec** tab
 5. Open a MUD client or your browser and connect to http://localhost:4001
 
