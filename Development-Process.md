@@ -7,7 +7,7 @@ This environment will include the same software and setup used on our Live serve
 ### Cloning the Repository
 
 1. Install a [Git](https://git-scm.com/downloads) client on your computer
-2. Navigate to a project directory (e.g. cd c:\User\Name\Projects)
+2. Navigate to a project directory (e.g. cd c:\Users\Name\Projects)
 3. Run `git clone https://github.com/PixariMudOrg/pixariMud.git`
 
 ### Installing Docker
@@ -20,9 +20,16 @@ This environment will include the same software and setup used on our Live serve
 ### Running the MUD in Docker
 
 1. Go to **Images** and click the **Run** button (i.e. It looks like a play icon)
-2. Expand the **Optional Settings** and open / allow all the **Ports**
-    - i.e. Enter 4000 in the **Host Port** for :4000/tcp
-    - Do the same for the 4001 and 4002 ports too 
+2. Expand the **Optional Settings** and add some settings ...
+    - Enter a name for the container
+        - e.g. PixariMUD
+    - Under **Ports**
+        - Enter 4000 in the **Host Port** for :4000/tcp
+        - Do the same for the 4001 and 4002 ports too
+    - Under **Volumes**
+        - Enter the path to your cloned repository for **Host Path**
+            - e.g. `C:\Users\Name\Projects\pixariMud`
+        - Enter `/usr/src/game` for **Container Path**
 3. Click **Run** again to create a new container for the image
 4. This should automatically start the Evennia server
 5. It will display the server output in **Containers > Random Name > Logs**
