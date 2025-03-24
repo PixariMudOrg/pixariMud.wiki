@@ -24,7 +24,7 @@ This environment will include the same software and setup used on our Live serve
 3. This should automatically start the Evennia server
 4. It will display the server output in **Containers > Random Name > Logs**
 5. You can get a command line and interact with the server in the **Exec** tab
-6. Open a MUD client or your browser and connect to http://localhost:4001
+6. Open a MUD client to localhost:4000 or your browser to http://localhost:4001
 
 ### Making Updates to the MUD
 
