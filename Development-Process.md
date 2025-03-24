@@ -7,7 +7,7 @@ This environment will include the same software and setup used on our Live serve
 ### Cloning the Repository
 
 1. Install a [Git](https://git-scm.com/downloads) client on your computer
-2. Navigate to a project directory (e.g. cd c:\User\User\Projects)
+2. Navigate to a project directory (e.g. cd c:\User\Name\Projects)
 3. Run `git clone https://github.com/PixariMudOrg/pixariMud.git`
 
 ### Installing Docker
