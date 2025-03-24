@@ -25,7 +25,7 @@ This environment will include the same software and setup used on our Live serve
         - e.g. PixariMUD
     - Under **Ports**
         - Enter 4000 in the **Host Port** for :4000/tcp
-        - Do the same for the 4001 and 4002 ports too
+        - Do the same for the 4001 and 4002 ports
     - Under **Volumes**
         - Enter the path to your cloned repository for **Host Path**
             - e.g. `C:\Users\Name\Projects\pixariMud`
