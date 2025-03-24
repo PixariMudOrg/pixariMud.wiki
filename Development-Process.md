@@ -15,7 +15,7 @@ This environment will include the same software and setup used on our Live serve
 1. Download [Docker Desktop](https://www.docker.com/products/docker-desktop/) for your computer
 2. Install the software and reboot to complete the installation
 3. Open **Docker Desktop** and search for `snocrash/pixarimud`
-4. Pull the **latest** tag
+4. Pull the **latest** tag to your local computer
 
 ### Running the MUD in Docker
 
