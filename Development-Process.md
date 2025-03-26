@@ -48,7 +48,7 @@ This means most [modifications](https://www.evennia.com/docs/latest/Howtos/Begin
 
 Please make sure to test the new addition, and if everything works as expected, then it can be committed using Git and pushed to the main [branch](https://github.com/PixariMudOrg/pixariMud/tree/main) in our repository.
 
-**TODO:** Add a short example explaining the local branch / PR process for new features and bug fixes
+**TODO:** Explain the local branch / PR process for new features and bug fixes and update the instructions above ^
 
 ### Deploying Updates to Test
 
