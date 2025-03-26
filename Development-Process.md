@@ -42,11 +42,11 @@ The MUD runs on a custom [Evennia](https://www.evennia.com) server, which is bui
 
 > You create code and then you tell Evennia where that code is and when it should be used.
 
-This means most [modifications](https://www.evennia.com/docs/latest/Howtos/Beginner-Tutorial/Part1/Beginner-Tutorial-Part1-Overview.html) are done through code and added to the [evennia](evennia) sub-directory.
+This means most [modifications](https://www.evennia.com/docs/latest/Howtos/Beginner-Tutorial/Part1/Beginner-Tutorial-Part1-Overview.html) are done through code and added to the [evennia](https://github.com/PixariMudOrg/pixariMud/tree/main/evennia) sub-directory.
 
 **TODO:** Add a short example for creating a [custom command](https://www.evennia.com/docs/latest/Howtos/Beginner-Tutorial/Part1/Beginner-Tutorial-Adding-Commands.html#creating-a-custom-command)
 
-Please make sure to test the new addition, and if everything works as expected, then it can be committed using Git and pushed to the main [branch](https://github.com/PixariMudOrg/pixariMud) in our repository.
+Please make sure to test the new addition, and if everything works as expected, then it can be committed using Git and pushed to the main [branch](https://github.com/PixariMudOrg/pixariMud/tree/main) in our repository.
 
 ### Deploying Updates to Test
 
